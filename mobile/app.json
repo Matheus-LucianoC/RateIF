@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "RateIF Mobile",
+    "slug": "rateif-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.rateif.mobile",
+      "versionCode": 1,
+      "permissions": []
+    },
+    "ios": {
+      "bundleIdentifier": "com.rateif.mobile",
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-secure-store"
+    ],
+    "extra": {
+      "apiUrl": "",
+      "buildProfile": "local",
+      "eas": {
+        "projectId": "80f7bcec-5ba8-471c-aa8d-1b82169368a4"
+      }
+    },
+    "owner": "mlcf"
+  }
+}
